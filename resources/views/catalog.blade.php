@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -19,14 +19,14 @@
 
     <style>
         :root {
-            --pink: #df82c8;
-            --pink-dark: #b95aa5;
-            --pink-bg: #fae8f5;
-            --purple: #9b5996;
-            --purple-dark: #84457f;
+            --pink: #8e5b74;
+            --pink-dark: #70435a;
+            --pink-bg: #f6eff2;
+            --purple: #8e5b74;
+            --purple-dark: #5c3448;
             --text: #2c2129;
             --muted: #7c6476;
-            --border: #ecd2e6;
+            --border: rgba(142, 91, 116, 0.16);
         }
 
         *, *::before, *::after {
@@ -70,7 +70,7 @@
 
         /* NAVBAR */
         .navbar-web {
-            background: rgba(255, 249, 253, 0.95);
+            background: rgba(253, 251, 249, 0.88);
             backdrop-filter: blur(8px);
             border-bottom: 1px solid var(--border);
             position: sticky;
@@ -85,6 +85,8 @@
             gap: 20px;
             min-height: 72px;
             flex-wrap: wrap;
+            max-width: none;
+            padding: 0 28px;
         }
 
         .brand {
@@ -98,7 +100,7 @@
             width: 34px;
             height: 34px;
             border-radius: 50%;
-            background: #f6d5ec;
+            background: #f4ebe6;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -107,7 +109,7 @@
 
         .brand-name {
             font-family: 'Playfair Display', Georgia, serif;
-            color: #9f4b8e;
+            color: #241b20;
             font-size: 22px;
             font-weight: 700;
             font-style: italic;
@@ -139,8 +141,8 @@
             width: 230px;
             display: flex;
             align-items: center;
-            background: #fff4fb;
-            border: 1px solid #e7c4df;
+            background: #ffffff;
+            border: 1px solid rgba(142, 91, 116, 0.22);
             border-radius: 999px;
             padding: 7px 14px;
         }
@@ -404,7 +406,7 @@
         }
 
         footer strong {
-            color: #9f4b8e;
+            color: #241b20;
             font-family: 'Playfair Display', Georgia, serif;
             font-size: 18px;
             display: block;
@@ -463,7 +465,7 @@
 <header class="navbar-web">
     <div class="container-web navbar-inner">
         <a href="/" class="brand">
-            <span class="brand-icon">🌸</span>
+            <img src="{{ asset('images/bloomify-logo.jpg') }}" alt="Bloomify Logo" class="brand-icon" style="object-fit: cover; border-radius: 50%;">
             <span class="brand-name">Bloomify</span>
         </a>
 

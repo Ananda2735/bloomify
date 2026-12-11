@@ -1,4 +1,4 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -21,7 +21,7 @@
             background:
                 radial-gradient(circle at 12% 18%, rgba(255, 192, 224, 0.55) 0%, transparent 45%),
                 radial-gradient(circle at 88% 75%, rgba(255, 182, 219, 0.35) 0%, transparent 50%),
-                linear-gradient(180deg, #fff5fa 0%, #fdeaf4 100%);
+                linear-gradient(180deg, #fdfbf9 0%, #f7f1ee 100%);
             color: #4a2341;
             font-family: 'DM Sans', sans-serif;
             min-height: 100vh;
@@ -42,7 +42,7 @@
             padding: 16px 5%;
             background: rgba(255, 249, 253, 0.92);
             backdrop-filter: blur(10px);
-            border-bottom: 1.5px solid #ffd1e8;
+            border-bottom: 1.5px solid rgba(197, 160, 125, 0.35);
             position: sticky;
             top: 0;
             z-index: 10;
@@ -655,7 +655,7 @@
                                         return `
                                             <td>
                                                 <div>${escapeHtml(formatValue(key, record[key]))}</div>
-                                                ${hasProof ? `<button type="button" onclick="viewDeliveryProof(${record.id})" style="margin-top:6px; padding:4px 10px; border-radius:8px; border:1px solid #e57bb2; background:#fff5fa; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer;">🖼️ Lihat Bukti</button>` : ''}
+                                                ${hasProof ? `<button type="button" onclick="viewDeliveryProof(${record.id})" style="margin-top:6px; padding:4px 10px; border-radius:8px; border:1px solid #e57bb2; background:#fdfbf9; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer;">🖼️ Lihat Bukti</button>` : ''}
                                             </td>
                                         `;
                                     }
@@ -669,11 +669,11 @@
                                                             <option value="shipped" ${record.status === 'shipped' ? 'selected' : ''}>🚚 Dalam Perjalanan (shipped)</option>
                                                             <option value="completed" ${record.status === 'completed' ? 'selected' : ''}>✅ Selesai Mengirim (completed)</option>
                                                         </select>
-                                                        <label style="display:inline-block; padding:5px 10px; border-radius:8px; background:#fdf6fb; border:1px dashed #b95aa5; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer; text-align:center;">
+                                                        <label style="display:inline-block; padding:5px 10px; border-radius:8px; background:#fdf6fb; border:1px dashed #70435a; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer; text-align:center;">
                                                             📷 Upload Bukti Terima
                                                             <input type="file" accept="image/*" style="display:none;" onchange="handleProofUpload(${record.id}, this)">
                                                         </label>
-                                                        <label style="display:inline-block; padding:5px 10px; border-radius:8px; background:#fff5fa; border:1px solid #e57bb2; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer; text-align:center;">
+                                                        <label style="display:inline-block; padding:5px 10px; border-radius:8px; background:#fdfbf9; border:1px solid #e57bb2; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer; text-align:center;">
                                                             📸 Buka Kamera
                                                             <input type="file" accept="image/*" capture="environment" style="display:none;" onchange="handleProofUpload(${record.id}, this)">
                                                         </label>
@@ -699,7 +699,7 @@
                                         return `
                                             <td>
                                                 <div>${escapeHtml(formatValue(key, record[key]))}</div>
-                                                ${hasProof ? `<button type="button" onclick="viewDeliveryProof(${record.id})" style="margin-top:6px; padding:4px 10px; border-radius:8px; border:1px solid #e57bb2; background:#fff5fa; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer;">🖼️ Lihat Bukti</button>` : ''}
+                                                ${hasProof ? `<button type="button" onclick="viewDeliveryProof(${record.id})" style="margin-top:6px; padding:4px 10px; border-radius:8px; border:1px solid #e57bb2; background:#fdfbf9; color:#8c4a7b; font-size:11px; font-weight:600; cursor:pointer;">🖼️ Lihat Bukti</button>` : ''}
                                             </td>
                                         `;
                                     }
@@ -886,7 +886,7 @@
         const modal = document.createElement('div');
         modal.style.cssText = 'position:fixed; inset:0; background:rgba(74,35,65,0.5); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; z-index:9999; padding:20px;';
         modal.innerHTML = `
-            <div style="background:#fff; border-radius:24px; max-width:420px; width:100%; padding:24px; text-align:center; border:1.5px solid #ffd1e8; box-shadow:0 20px 45px rgba(140,74,123,0.25);">
+            <div style="background:#fff; border-radius:24px; max-width:420px; width:100%; padding:24px; text-align:center; border:1.5px solid rgba(197, 160, 125, 0.35); box-shadow:0 20px 45px rgba(140,74,123,0.25);">
                 <h3 style="margin:0 0 6px; color:#4a2341; font-size:18px;">📷 Bukti Pengiriman</h3>
                 <p style="margin:0 0 14px; font-size:12px; color:#8c4a7b;">Pesanan #${orderId} &bull; ${escapeHtml(proof.time || '')}</p>
                 <img src="${proof.dataUrl}" alt="Bukti Pengiriman" style="width:100%; max-height:320px; object-fit:contain; border-radius:14px; border:1px solid #f2ddef; margin-bottom:16px;">

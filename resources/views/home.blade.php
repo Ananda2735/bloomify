@@ -14,14 +14,16 @@
 
     <style>
         :root {
-            --pink: #df82c8;
-            --pink-dark: #b95aa5;
-            --pink-bg: #fae8f5;
-            --purple: #9b5996;
-            --purple-dark: #84457f;
-            --text: #2c2129;
-            --muted: #7c6476;
-            --border: #ecd2e6;
+            --pink: #8e5b74;
+            --pink-dark: #70435a;
+            --pink-bg: #f6eff2;
+            --purple: #8e5b74;
+            --purple-dark: #5c3448;
+            --champagne: #c5a07d;
+            --ivory: #faf7f5;
+            --text: #241b20;
+            --muted: #6e5d66;
+            --border: rgba(142, 91, 116, 0.16);
         }
 
         *, *::before, *::after {
@@ -37,9 +39,9 @@
         body {
             font-family: 'Poppins', sans-serif;
             background:
-                radial-gradient(circle at 12% 18%, rgba(255, 192, 224, 0.65) 0%, transparent 45%),
-                radial-gradient(circle at 88% 75%, rgba(255, 182, 219, 0.45) 0%, transparent 50%),
-                linear-gradient(180deg, #fff5fa 0%, #fdeaf4 100%);
+                radial-gradient(circle at 12% 15%, rgba(197, 160, 125, 0.10) 0%, transparent 45%),
+                radial-gradient(circle at 88% 80%, rgba(142, 91, 116, 0.08) 0%, transparent 50%),
+                linear-gradient(180deg, #fdfbf9 0%, #f7f1ee 100%);
             color: var(--text);
             min-height: 100vh;
             display: flex;
@@ -47,10 +49,10 @@
         }
 
         .hero-section {
-            background: linear-gradient(135deg, #ffffff 0%, #ffe8f4 100%) !important;
-            border: 1.5px solid #ffd1e8 !important;
-            border-radius: 32px !important;
-            box-shadow: 0 18px 42px rgba(219, 112, 168, 0.16) !important;
+            background: linear-gradient(135deg, #ffffff 0%, #f9f3f0 100%) !important;
+            border: 1px solid rgba(197, 160, 125, 0.35) !important;
+            border-radius: 16px !important;
+            box-shadow: 0 18px 45px rgba(36, 27, 32, 0.06) !important;
         }
 
         @keyframes marqueeScroll {
@@ -59,14 +61,14 @@
         }
 
         .genz-marquee {
-            margin-top: 22px;
+            margin-top: 24px;
             overflow: hidden;
-            background: linear-gradient(90deg, #e57bb2, #f49ac9, #e57bb2);
-            color: #fff;
+            background: linear-gradient(90deg, #241b20, #3b2a33, #241b20);
+            color: #f5ece6;
             border-radius: 999px;
             padding: 11px 0;
-            box-shadow: 0 10px 24px rgba(229, 123, 178, 0.28);
-            border: 1px solid #ffd6eb;
+            box-shadow: 0 10px 24px rgba(36, 27, 32, 0.12);
+            border: 1px solid rgba(197, 160, 125, 0.4);
         }
 
         .genz-marquee-track {
@@ -104,9 +106,9 @@
         /* NAVBAR ATAS */
 
         .navbar-web {
-            background: rgba(255, 249, 253, 0.95);
-            backdrop-filter: blur(8px);
-            border-bottom: 1px solid var(--border);
+            background: rgba(253, 251, 249, 0.88);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(197, 160, 125, 0.25);
             position: sticky;
             top: 0;
             z-index: 50;
@@ -119,6 +121,8 @@
             gap: 20px;
             min-height: 72px;
             flex-wrap: wrap;
+            max-width: none;
+            padding: 0 28px;
         }
 
         .brand {
@@ -132,7 +136,8 @@
             width: 34px;
             height: 34px;
             border-radius: 50%;
-            background: #f6d5ec;
+            background: #f4ebe6;
+            border: 1px solid rgba(197, 160, 125, 0.45);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -141,10 +146,11 @@
 
         .brand-name {
             font-family: 'Playfair Display', Georgia, serif;
-            color: #9f4b8e;
-            font-size: 22px;
+            color: #241b20;
+            font-size: 23px;
             font-weight: 700;
             font-style: italic;
+            letter-spacing: 0.02em;
         }
 
         .nav-links {
@@ -173,8 +179,8 @@
             width: 230px;
             display: flex;
             align-items: center;
-            background: #fff4fb;
-            border: 1px solid #e7c4df;
+            background: #ffffff;
+            border: 1px solid rgba(142, 91, 116, 0.22);
             border-radius: 999px;
             padding: 7px 14px;
         }
@@ -586,7 +592,7 @@
 <header class="navbar-web">
     <div class="container-web navbar-inner">
         <a href="/" class="brand">
-            <span class="brand-icon">🌸</span>
+            <img src="{{ asset('images/bloomify-logo.jpg') }}" alt="Bloomify Logo" class="brand-icon" style="object-fit: cover; border-radius: 50%;">
             <span class="brand-name">Bloomify</span>
         </a>
 
@@ -620,7 +626,6 @@
         <!-- HERO BANNER -->
         <section class="hero-card">
             <div class="hero-content">
-                <div class="hero-logo">🌸 Bloomify</div>
                 <span class="hero-label">Special Moment With Bloomify</span>
                 <h1>Hari Ibu,<br>Kasih Sayang Terindah</h1>
                 <p>
@@ -731,27 +736,30 @@
         </section>
 
         <!-- PENGENALAN E-COMMERCE BLOOMIFY -->
-        <section id="tentang" style="margin-top: 64px; background: linear-gradient(135deg, #fff5fc 0%, #ffffff 55%, #fbe8f6 100%); border-radius: 28px; padding: 48px 36px; box-shadow: 0 16px 40px rgba(140, 74, 123, 0.1); border: 1px solid #f2ddef;">
-            <div style="text-align: center; max-width: 680px; margin: 0 auto 38px;">
-                <span style="display: inline-block; background: linear-gradient(135deg, #f8dff1, #f3c4e6); color: #7d366c; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 7px 16px; border-radius: 999px;">✨ Fresh Blooms, Good Vibes Only</span>
-                <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 32px; color: #4a2341; margin: 14px 0 12px;">Bunga Estetik untuk Setiap Momen Spesialmu</h2>
-                <p style="margin: 0; font-size: 14px; color: #6c4f65; line-height: 1.8;">
+        <section id="tentang" style="position: relative; overflow: hidden; margin-top: 64px; background: radial-gradient(circle at 10% 15%, rgba(255, 209, 232, 0.55) 0%, transparent 45%), radial-gradient(circle at 90% 85%, rgba(232, 180, 235, 0.45) 0%, transparent 45%), linear-gradient(135deg, #fff6fb 0%, #ffffff 50%, #fdf0f8 100%); border-radius: 32px; padding: 54px 36px; box-shadow: 0 20px 50px rgba(140, 74, 123, 0.12); border: 1.5px solid #f7d6ea;">
+            <div style="position: relative; z-index: 1; text-align: center; max-width: 680px; margin: 0 auto 42px;">
+                <span style="display: inline-flex; align-items: center; gap: 6px; background: rgba(255, 255, 255, 0.9); border: 1px solid #f3c4e6; color: #8c4a7b; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; padding: 8px 18px; border-radius: 999px; box-shadow: 0 4px 14px rgba(219, 112, 168, 0.15);">✨ Fresh Blooms, Good Vibes Only</span>
+                <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 34px; color: #4a2341; margin: 16px 0 12px; line-height: 1.25;">Bunga Estetik untuk <em style="color: #b84b8e; font-style: italic;">Setiap Momen</em> Spesialmu</h2>
+                <p style="margin: 0; font-size: 14.5px; color: #6c4f65; line-height: 1.8;">
                     Bloomify hadir buat kamu yang pengen kasih hadiah berkesan tanpa ribet. Pilih buket favoritmu, checkout dalam hitungan detik, dan biar kami yang antar dengan penuh cinta.
                 </p>
             </div>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
-                <div style="background: rgba(255,255,255,0.85); backdrop-filter: blur(8px); border-radius: 22px; padding: 26px 22px; border: 1px solid #f2ddef; text-align: center; box-shadow: 0 8px 20px rgba(140, 74, 123, 0.05);">
-                    <div style="font-size: 30px; margin-bottom: 10px;">🌷</div>
+            <div style="position: relative; z-index: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px;">
+                <div style="background: linear-gradient(180deg, rgba(255,255,255,0.95) 0%, #fff4fa 100%); backdrop-filter: blur(12px); border-radius: 26px; padding: 28px 24px; border: 1.5px solid #f7d6ea; text-align: center; box-shadow: 0 12px 28px rgba(219, 112, 168, 0.08); transition: transform 0.25s ease;" onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="width: 54px; height: 54px; margin: 0 auto 14px; border-radius: 18px; background: linear-gradient(135deg, #ffe0f0, #f8c6e4); display: flex; align-items: center; justify-content: center; font-size: 26px; box-shadow: 0 6px 16px rgba(229, 123, 178, 0.2);">🌷</div>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #b84b8e; background: #ffeaf5; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;">#FreshDaily</span>
                     <h3 style="margin: 0 0 8px; font-size: 16px; color: #4a2341; font-weight: 700;">100% Fresh &amp; Aesthetic</h3>
                     <p style="margin: 0; font-size: 13px; color: #6c4f65; line-height: 1.65;">Dipetik dan dirangkai setiap hari biar tetap segar dan Instagrammable.</p>
                 </div>
-                <div style="background: rgba(255,255,255,0.85); backdrop-filter: blur(8px); border-radius: 22px; padding: 26px 22px; border: 1px solid #f2ddef; text-align: center; box-shadow: 0 8px 20px rgba(140, 74, 123, 0.05);">
-                    <div style="font-size: 30px; margin-bottom: 10px;">⚡</div>
+                <div style="background: linear-gradient(180deg, rgba(255,255,255,0.95) 0%, #fdf2ff 100%); backdrop-filter: blur(12px); border-radius: 26px; padding: 28px 24px; border: 1.5px solid #ebd2f7; text-align: center; box-shadow: 0 12px 28px rgba(140, 74, 123, 0.08); transition: transform 0.25s ease;" onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="width: 54px; height: 54px; margin: 0 auto 14px; border-radius: 18px; background: linear-gradient(135deg, #f3dcff, #e4bdf9); display: flex; align-items: center; justify-content: center; font-size: 26px; box-shadow: 0 6px 16px rgba(168, 78, 148, 0.2);">⚡</div>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #8c4a7b; background: #f6e8ff; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;">#ExpressVibes</span>
                     <h3 style="margin: 0 0 8px; font-size: 16px; color: #4a2341; font-weight: 700;">Same-Day Delivery</h3>
                     <p style="margin: 0; font-size: 13px; color: #6c4f65; line-height: 1.65;">Kirim cepat &amp; aman langsung ke tangan orang tersayang tepat waktu.</p>
                 </div>
-                <div style="background: rgba(255,255,255,0.85); backdrop-filter: blur(8px); border-radius: 22px; padding: 26px 22px; border: 1px solid #f2ddef; text-align: center; box-shadow: 0 8px 20px rgba(140, 74, 123, 0.05);">
-                    <div style="font-size: 30px; margin-bottom: 10px;">🎀</div>
+                <div style="background: linear-gradient(180deg, rgba(255,255,255,0.95) 0%, #fff4f8 100%); backdrop-filter: blur(12px); border-radius: 26px; padding: 28px 24px; border: 1.5px solid #f7d6ea; text-align: center; box-shadow: 0 12px 28px rgba(219, 112, 168, 0.08); transition: transform 0.25s ease;" onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="width: 54px; height: 54px; margin: 0 auto 14px; border-radius: 18px; background: linear-gradient(135deg, #ffdbe9, #f7bdd6); display: flex; align-items: center; justify-content: center; font-size: 26px; box-shadow: 0 6px 16px rgba(229, 123, 178, 0.2);">🎀</div>
+                    <span style="display: inline-block; font-size: 10px; font-weight: 700; color: #b84b8e; background: #ffeaf5; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;">#CoquetteWrap</span>
                     <h3 style="margin: 0 0 8px; font-size: 16px; color: #4a2341; font-weight: 700;">Curated Wrapping</h3>
                     <p style="margin: 0; font-size: 13px; color: #6c4f65; line-height: 1.65;">Desain wrapping kekinian untuk wisuda, ulang tahun, hingga anniversary.</p>
                 </div>
@@ -765,7 +773,7 @@
             <p style="margin: 0 auto 36px; max-width: 560px; font-size: 14px; color: #6c4f65;">Tim kreatif di balik Bloomify yang bikin pengalaman belanja bungamu makin estetik.</p>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px;">
                 <div style="background: #fff; border-radius: 24px; padding: 24px 18px; border: 1px solid #f2ddef; box-shadow: 0 10px 28px rgba(125, 54, 108, 0.08); transition: transform 0.25s ease;" onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
-                    <img src="/images/jara.jpg" alt="Zahra Zaskia Aulia Putri" onerror="this.onerror=null; this.src='/images/jara.jpg';" style="width: 104px; height: 104px; border-radius: 50%; object-fit: cover; margin: 0 auto 14px; display: block; border: 4px solid #f8dff1; box-shadow: 0 6px 16px rgba(140, 74, 123, 0.18);">
+                    <img src="/images/tasya.jpeg" alt="Zahra Zaskia Aulia Putri" onerror="this.onerror=null; this.src='/images/jara.jpg';" style="width: 104px; height: 104px; border-radius: 50%; object-fit: cover; margin: 0 auto 14px; display: block; border: 4px solid #f8dff1; box-shadow: 0 6px 16px rgba(140, 74, 123, 0.18);">
                     <h3 style="margin: 0 0 6px; font-family: 'Playfair Display', Georgia, serif; font-size: 18px; color: #4a2341;">Ananda Tasya</h3>
                     <p style="margin: 0 0 10px; font-size: 12.5px; color: #8c4a7b; font-weight: 600;">Junior Fullstack &amp; Web Developer</p>
                     <span style="display: inline-block; background: #fdf6fb; color: #7d366c; font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 999px; border: 1px solid #f2ddef;">@ananda.dev</span>
@@ -795,7 +803,7 @@
     <!-- FOOTER -->
     <footer style="margin-top: 64px; padding: 32px 20px; text-align: center; background: linear-gradient(135deg, #fff0f7 0%, #ffe3f1 100%); border-top: 1.5px solid #ffd1e8; color: #6c4f65; font-size: 14px; display: block;">
         <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; color: #7d366c; margin-bottom: 6px;">🌸 Bloomify</div>
-        <p style="margin: 0; font-size: 13px; color: #8c4a7b;">&copy; <span style="font-weight: 700;">bloomify.2026</span> &mdash; Toko Bunga Online Terpercaya</p>
+        <p style="margin: 0; font-size: 13px; color: #8c4a7b;">&copy; <span style="font-weight: 700;">bloomify</span> &mdash; Toko Bunga Online Terpercaya</p>
     </footer>
 
     <script>

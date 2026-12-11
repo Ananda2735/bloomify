@@ -1,4 +1,4 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -607,7 +607,7 @@
             const vaNumber = '8800 0812 3456 7890';
             title = 'Silakan Transfer ke Virtual Account 🏦';
             infoHtml = `
-                <div style="background:#fff5fa; border:1.5px solid #ffd1e8; border-radius:16px; padding:16px; margin:14px 0; text-align:center;">
+                <div style="background:#fdfbf9; border:1.5px solid rgba(197, 160, 125, 0.35); border-radius:16px; padding:16px; margin:14px 0; text-align:center;">
                     <div style="font-size:12px; color:#8c4a7b; font-weight:600;">BCA Virtual Account</div>
                     <div style="font-size:20px; font-weight:700; color:#4a2341; letter-spacing:1px; margin:6px 0;">${vaNumber}</div>
                     <div style="font-size:12px; color:#6c4f65;">a.n. Bloomify Official</div>
@@ -617,7 +617,7 @@
             const ewNumber = '0812-3456-7890';
             title = 'Silakan Transfer ke E-Wallet 📱';
             infoHtml = `
-                <div style="background:#fff5fa; border:1.5px solid #ffd1e8; border-radius:16px; padding:16px; margin:14px 0; text-align:center;">
+                <div style="background:#fdfbf9; border:1.5px solid rgba(197, 160, 125, 0.35); border-radius:16px; padding:16px; margin:14px 0; text-align:center;">
                     <div style="font-size:12px; color:#8c4a7b; font-weight:600;">DANA / OVO / GoPay</div>
                     <div style="font-size:20px; font-weight:700; color:#4a2341; letter-spacing:1px; margin:6px 0;">${ewNumber}</div>
                     <div style="font-size:12px; color:#6c4f65;">a.n. Bloomify Official</div>
@@ -625,7 +625,7 @@
             `;
         } else {
             infoHtml = `
-                <div style="background:#fff5fa; border:1.5px solid #ffd1e8; border-radius:16px; padding:14px; margin:14px 0; text-align:center; font-size:13px; color:#6c4f65;">
+                <div style="background:#fdfbf9; border:1.5px solid rgba(197, 160, 125, 0.35); border-radius:16px; padding:14px; margin:14px 0; text-align:center; font-size:13px; color:#6c4f65;">
                     💵 Bayar di Tempat (COD). Siapkan uang pas saat kurir tiba ya!
                 </div>
             `;
@@ -634,7 +634,7 @@
         const modal = document.createElement('div');
         modal.style.cssText = 'position:fixed; inset:0; background:rgba(74,35,65,0.45); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; z-index:9999; padding:20px;';
         modal.innerHTML = `
-            <div style="background:#fff; border-radius:26px; max-width:400px; width:100%; padding:28px 24px; box-shadow:0 20px 45px rgba(140,74,123,0.25); border:1.5px solid #ffd1e8; text-align:center;">
+            <div style="background:#fff; border-radius:26px; max-width:400px; width:100%; padding:28px 24px; box-shadow:0 20px 45px rgba(140,74,123,0.25); border:1.5px solid rgba(197, 160, 125, 0.35); text-align:center;">
                 <h3 style="margin:0 0 6px; font-size:18px; color:#4a2341;">${title}</h3>
                 <p style="margin:0; font-size:12.5px; color:#8c4a7b;">No. Pesanan: <strong>${order.order_number}</strong></p>
                 ${infoHtml}

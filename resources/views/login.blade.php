@@ -1,4 +1,4 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -22,7 +22,7 @@
             background:
                 radial-gradient(circle at 15% 20%, rgba(255, 192, 224, 0.7) 0%, transparent 45%),
                 radial-gradient(circle at 85% 80%, rgba(223, 130, 200, 0.35) 0%, transparent 50%),
-                linear-gradient(180deg, #fff5fa 0%, #fdeaf4 100%);
+                linear-gradient(180deg, #fdfbf9 0%, #f7f1ee 100%);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -36,7 +36,7 @@
             grid-template-columns: 1fr 1fr;
             background: rgba(255, 255, 255, 0.94);
             backdrop-filter: blur(18px);
-            border: 1.5px solid #ffd1e8;
+            border: 1.5px solid rgba(197, 160, 125, 0.35);
             border-radius: 30px;
             overflow: hidden;
             box-shadow: 0 24px 55px rgba(219, 112, 168, 0.22);
