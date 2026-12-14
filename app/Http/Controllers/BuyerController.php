@@ -125,10 +125,11 @@ class BuyerController extends Controller
 
             $finalTotal = max(0, $remaining - $saldoUsed);
 
-            // Kurangi stok, saldo, dan koin
+            // Kurangi stok, saldo, dan koin, lalu beri bonus koin checkout
             $product->decrement('stock', $data['quantity']);
             $user->decrement('koin', $koinUsed);
             $user->decrement('saldo', $saldoUsed);
+            $user->increment('koin', 100);
 
             $isDigitalPending = $finalTotal > 0 && in_array($data['payment_method'], ['Transfer Bank', 'E-Wallet'], true);
             $paymentStatus = $isDigitalPending || $data['payment_method'] === 'COD' ? 'belum_dibayar' : 'lunas';

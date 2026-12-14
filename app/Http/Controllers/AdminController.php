@@ -126,4 +126,29 @@ class AdminController extends Controller
 
         return back()->with('success', 'Penarikan saldo pendapatan sebesar Rp ' . number_format($data['amount'], 0, ',', '.') . ' ke ' . $data['bank_name'] . ' (' . $data['account_number'] . ') berhasil diproses!');
     }
+
+    /**
+     * Tambah akun kurir baru oleh Admin.
+     */
+    public function storeCourier(Request $request)
+    {
+        $data = $request->validate([
+            'name' => ['required', 'string', 'max:255'],
+            'email' => ['required', 'email', 'max:255', 'unique:users,email'],
+            'password' => ['required', 'string', 'min:6'],
+            'phone' => ['required', 'string', 'max:30'],
+            'address' => ['nullable', 'string', 'max:500'],
+        ]);
+
+        \App\Models\User::create([
+            'name' => $data['name'],
+            'email' => $data['email'],
+            'password' => \Illuminate\Support\Facades\Hash::make($data['password']),
+            'role' => 'kurir',
+            'phone' => $data['phone'],
+            'address' => $data['address'] ?? 'Pool Kurir Bloomify',
+        ]);
+
+        return back()->with('success', 'Akun kurir "' . $data['name'] . '" berhasil dibuat dan siap digunakan untuk login!');
+    }
 }

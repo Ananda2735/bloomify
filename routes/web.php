@@ -54,6 +54,7 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     Route::get('/dashboard', [AdminController::class, 'dashboard'])->name('dashboard');
     Route::get('/export', [AdminController::class, 'exportExcel'])->name('export');
     Route::post('/withdraw', [AdminController::class, 'withdraw'])->name('withdraw');
+    Route::post('/couriers', [AdminController::class, 'storeCourier'])->name('couriers.store');
 });
 
 // Role: Kurir

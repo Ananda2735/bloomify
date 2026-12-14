@@ -106,5 +106,39 @@
             </table>
         </div>
     </div>
+
+    <!-- Tambah Akun Kurir Baru -->
+    <div class="mt-8 bg-white/80 backdrop-blur border border-pink-200 rounded-2xl p-6 shadow-sm">
+        <h2 class="text-lg font-bold text-[#6D3B63] mb-1">Tambah Akun Kurir Baru</h2>
+        <p class="text-xs text-gray-500 mb-4">Buat akun untuk kurir atau karyawan toko yang baru bergabung agar bisa langsung login.</p>
+        <form action="{{ route('admin.couriers.store') }}" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            @csrf
+            <div>
+                <label class="block text-xs font-semibold text-[#6D3B63] mb-1">Nama Lengkap</label>
+                <input type="text" name="name" required placeholder="Contoh: Budi Santoso" class="w-full rounded-xl border border-pink-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300">
+            </div>
+            <div>
+                <label class="block text-xs font-semibold text-[#6D3B63] mb-1">Email</label>
+                <input type="email" name="email" required placeholder="kurir.baru@bloomify.id" class="w-full rounded-xl border border-pink-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300">
+            </div>
+            <div>
+                <label class="block text-xs font-semibold text-[#6D3B63] mb-1">Password</label>
+                <input type="password" name="password" required minlength="6" placeholder="Minimal 6 karakter" class="w-full rounded-xl border border-pink-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300">
+            </div>
+            <div>
+                <label class="block text-xs font-semibold text-[#6D3B63] mb-1">No. HP / WhatsApp</label>
+                <input type="text" name="phone" required placeholder="081234567890" class="w-full rounded-xl border border-pink-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300">
+            </div>
+            <div class="md:col-span-2">
+                <label class="block text-xs font-semibold text-[#6D3B63] mb-1">Alamat (Opsional)</label>
+                <input type="text" name="address" placeholder="Pool Kurir Bloomify" class="w-full rounded-xl border border-pink-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300">
+            </div>
+            <div class="md:col-span-2">
+                <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#6D3B63] hover:bg-[#572d4f] text-white text-sm font-semibold transition">
+                    + Buat Akun Kurir
+                </button>
+            </div>
+        </form>
+    </div>
 </div>
 @endsection

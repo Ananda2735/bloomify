@@ -71,12 +71,12 @@ class AuthController extends Controller
             'password' => Hash::make($data['password']),
             'role' => 'pembeli',
             'saldo' => 100000, // Bonus saldo awal Rp 100.000
-            'koin' => 1000,    // Bonus 1.000 koin
+            'koin' => 100,     // Bonus 100 koin
         ]);
 
         Auth::login($user);
 
-        return redirect()->route('buyer.catalog')->with('success', 'Selamat datang di Bloomify! Anda mendapatkan bonus Saldo Rp 100.000 & 1.000 Koin.');
+        return redirect()->route('buyer.catalog')->with('success', 'Selamat datang di Bloomify! Anda mendapatkan bonus Saldo Rp 100.000 & 100 Koin.');
     }
 
     public function logout(Request $request)
