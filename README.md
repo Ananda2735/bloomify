@@ -1,10 +1,10 @@
 # Bloomify
 
 KELOMPOK 8
-Ananda Tasya — 0110224144
-Zahra Zaskia Aulia Putri — 0110124011
-Alifa Fazilatun Nisa — 0110224198
-Rahma Hervina Dwi Lestari — 0110124120
+- Ananda Tasya — 0110224144
+- Zahra Zaskia Aulia Putri — 0110124011
+- Alifa Fazilatun Nisa — 0110224198
+- Rahma Hervina Dwi Lestari — 0110124120
 
 
 Aplikasi web e-commerce buket bunga berbasis Laravel 12, Vite, React, dan MySQL (Kelompok 8 — SIB Fullstack Web Developer, NF Academy).
@@ -22,7 +22,7 @@ Aplikasi web e-commerce buket bunga berbasis Laravel 12, Vite, React, dan MySQL 
 ## Cara Menjalankan di Lokal
 1. Clone repositori :
  
-   git clone <(https://github.com/Ananda2735/bloomify)>
+   git clone <https://github.com/Ananda2735/bloomify)>
  - cd bloomify
  -  composer install
  -  npm install
