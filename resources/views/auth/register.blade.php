@@ -6,7 +6,7 @@
 <div class="max-w-md mx-auto px-4 py-12">
     <div class="card-pastel rounded-3xl p-8 shadow-xl">
         <h1 class="font-serif-luxury text-3xl font-bold text-center text-[#4A1942] mb-2">Daftar Pembeli</h1>
-        <p class="text-center text-sm text-[#6D3B63] mb-6">Dapatkan bonus Saldo Rp 100.000 &amp; 1.000 Koin</p>
+        <p class="text-center text-sm text-[#6D3B63] mb-6">Dapatkan bonus 25 Koin untuk pengguna baru</p>
 
         @if($errors->any())
             <div class="mb-4 p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs">

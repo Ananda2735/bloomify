@@ -61,14 +61,14 @@
         <img src="images/tasya.jpeg"
          alt="Ananda Tasya" class="w-28 h-28 mx-auto rounded-full object-cover border-4 border-white shadow-md mb-4">
         <h3 class="font-serif-luxury text-xl font-bold text-[#4A1942]">Ananda Tasya</h3>
-        <p class="text-xs uppercase tracking-wider text-[#9D5C8E] font-semibold mt-1">Backend & UI Design</p>
+        <p class="text-xs uppercase tracking-wider text-[#9D5C8E] font-semibold mt-1">Head Team Backend Developer & UI Design</p>
         <p class="text-sm text-[#6D3B63] mt-3">Mengelola logika server, database pesanan, dan keamanan sistem agar setiap transaksi buket berjalan mulus.</p>
     </div>
         <div class="card-pastel rounded-3xl p-6 text-center shadow-sm hover:shadow-lg transition">
         <img src="images/jara.jpg"
          alt="Zahra Zaskia Aulia Putri" class="w-28 h-28 mx-auto rounded-full object-cover border-4 border-white shadow-md mb-4">
         <h3 class="font-serif-luxury text-xl font-bold text-[#4A1942]">Zahra Zaskia Aulia Putri</h3>
-        <p class="text-xs uppercase tracking-wider text-[#9D5C8E] font-semibold mt-1">Backend & UI Design</p>
+        <p class="text-xs uppercase tracking-wider text-[#9D5C8E] font-semibold mt-1">Backend Developer & UI Design</p>
         <p class="text-sm text-[#6D3B63] mt-3">Merancang antarmuka pengguna yang rapi sekaligus mengelola arsitektur database, API, dan logika sistem di balik layar.</p>
     </div>
     <div class="card-pastel rounded-3xl p-6 text-center shadow-sm hover:shadow-lg transition">

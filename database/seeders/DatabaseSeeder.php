@@ -74,7 +74,7 @@ class DatabaseSeeder extends Seeder
              [
                 'name' => 'Lavender Mist Dream',
                 'category' => 'Signature Bouqet',
-                'price' => 375000,
+                'price' => 175000,
                 'stock' => 15,
                 'description' => 'Mawar ungu pastel, lisianthus lavender, dan eucalyptus segar dalam balutan kertas korea.',
                 'image' => '/images/Lavender Mist Dream.jpeg',
@@ -83,7 +83,7 @@ class DatabaseSeeder extends Seeder
             [
                 'name' => 'champagne Rose & Lilac',
                 'category' => 'Bridal & Glamour',
-                'price' => 650000,
+                'price' => 250000,
                 'stock' => 8,
                 'description' => 'Buket mewah mawar champagne dan lilac dengan sentuhan mutiara elegan.',
                 'image' => '/images/hampagne Rose & Lilac.jpeg',
@@ -91,7 +91,7 @@ class DatabaseSeeder extends Seeder
             [
                 'name' => 'Soft Tulip Sorbet',
                 'category' => 'Seasonal',
-                'price' => 520000,
+                'price' => 300000,
                 'stock' => 12,
                 'description' => '15 tangkai tulip pastel pink segar langsung dari Belanda, cocok untuk momen spesial.',
                 'image' => '/images/lily sorbet.jpeg',
@@ -99,7 +99,7 @@ class DatabaseSeeder extends Seeder
             [
                 'name' => 'Mauve Hydrangea Cloud',
                 'category' => 'Luxury Pastel',
-                'price' => 430000,
+                'price' => 230000,
                 'stock' => 10,
                 'description' => 'Hydrangea ungu lembut yang rimbun dengan wrapping organza transparan.',
                 'image' => '/images/mauve.jpeg',
@@ -107,7 +107,7 @@ class DatabaseSeeder extends Seeder
             [
                 'name' => 'Burgundy & Pink Elegance',
                 'category' => 'Signature Bouquet',
-                'price' => 590000,
+                'price' => 190000,
                 'stock' => 14,
                 'description' => 'Kontras romantis antara mawar burgundy gelap dan carnation pastel pink.',
                 'image' => '/images/burgundy.jpeg',
@@ -115,7 +115,7 @@ class DatabaseSeeder extends Seeder
             [
                 'name' => 'Silk Lavender Forever (Bunga Palsu)',
                 'category' => 'Artificial / Bunga Palsu',
-                'price' => 295000,
+                'price' => 200000,
                 'stock' => 18,
                 'description' => 'Rangkaian bunga artificial lavender & baby breath sintetis dengan tampilan seperti asli.',
                 'image' => '/images/Silk Lavender .jpeg',
